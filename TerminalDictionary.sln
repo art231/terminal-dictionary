@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalDictionary.Application", "src\TerminalDictionary.Application\TerminalDictionary.Application\TerminalDictionary.Application.csproj", "{AE699629-3BAA-6027-5A22-CAA670B340A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalDictionary.Presentation", "src\TerminalDictionary.Presentation\TerminalDictionary.Presentation\TerminalDictionary.Presentation.csproj", "{57A62AB2-30EF-882C-F7CA-5F49FA9A196E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalDictionary.Infrastructure", "src\TerminalDictionary.Infrastructure\TerminalDictionary.Infrastructure\TerminalDictionary.Infrastructure.csproj", "{8D8A2B7F-D847-3B98-B1C5-B79CC5B50A2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalDictionary.Domain", "src\TerminalDictionary.Domain\TerminalDictionary.Domain\TerminalDictionary.Domain.csproj", "{B052C2E3-65FF-CDD3-DB95-03F11037CC14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE699629-3BAA-6027-5A22-CAA670B340A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE699629-3BAA-6027-5A22-CAA670B340A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE699629-3BAA-6027-5A22-CAA670B340A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE699629-3BAA-6027-5A22-CAA670B340A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57A62AB2-30EF-882C-F7CA-5F49FA9A196E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57A62AB2-30EF-882C-F7CA-5F49FA9A196E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57A62AB2-30EF-882C-F7CA-5F49FA9A196E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57A62AB2-30EF-882C-F7CA-5F49FA9A196E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D8A2B7F-D847-3B98-B1C5-B79CC5B50A2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D8A2B7F-D847-3B98-B1C5-B79CC5B50A2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D8A2B7F-D847-3B98-B1C5-B79CC5B50A2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D8A2B7F-D847-3B98-B1C5-B79CC5B50A2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B052C2E3-65FF-CDD3-DB95-03F11037CC14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B052C2E3-65FF-CDD3-DB95-03F11037CC14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B052C2E3-65FF-CDD3-DB95-03F11037CC14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B052C2E3-65FF-CDD3-DB95-03F11037CC14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AE699629-3BAA-6027-5A22-CAA670B340A9} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{57A62AB2-30EF-882C-F7CA-5F49FA9A196E} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{8D8A2B7F-D847-3B98-B1C5-B79CC5B50A2C} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{B052C2E3-65FF-CDD3-DB95-03F11037CC14} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83D175B4-FC09-4922-A5B9-8D3A647C0A8D}
+	EndGlobalSection
+EndGlobal
